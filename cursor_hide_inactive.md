@@ -13,10 +13,13 @@ compatibility:
 ---
 
 ## Beskrivelse
-Skjuler markøren efter 5 sekunders muse-inaktivitet.
+Skjuler musemarkøren når den ikke bevæger sig.
 
 Specifikt for Kiosk:
   Dette script forudsætter at følgendes scripts allerede er kørt:
   - Chromium Autostart
+    
+Bemærk at dette script skal køres igen,
+hvis Chromium Autostart bliver kørt senere.
 
 Dette script er blevet testet og virker på Ubuntu 22.04.
